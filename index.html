@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Service - Your Resume Deserves A Yes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="styleSheet" href="./style.css">
+
+</head>
+<body>
+    <!-- ===================================
+         HEADER & NAVIGATION
+         =================================== -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <img src="./company logo.png" class="logo">
+
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact" id="btn-quote">Get A Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================================
+         HERO SECTION
+         =================================== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left Content -->
+                <div class="hero-left">
+                    <h1 class="hero-title">
+                        Your Resume<br>
+                        <span class="hero-highlight">Deserves A Yes</span> Let's<br>
+                        Make It Happen
+                    </h1>
+                    <p class="hero-description">
+                        If Your Resume Isn't Getting Responses, It's Time For An Upgrade. 
+                        Get An ATS-Optimized Resume Crafted By HR Experts To Help You 
+                        Land More Interviews. Our Resumes Are Designed To Get Your Foot 
+                        In The Door And Place Your Name At The Top Of The Shortlist.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#packages" class="btn-primary">Resume Pakages</a>
+                        <a href="#contact" class="btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+
+                <!-- Right Content - Hero Image -->
+                <div class="hero-right">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-circle"></div>
+                        
+                        <!-- Hero Person Image Placeholder -->
+                        <img src="./hero-person.png " class="hero-person">
+
+
+                        <!-- Rating Card -->
+                        <div class="rating-card">
+                            <div class="rating-number">4.9</div>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                                <div class="rating-text">Instructor Rating</div>
+                            </div>
+                        </div>
+
+                        <!-- Stats Card -->
+                        <div class="stats-card">
+                            <div class="stats-icon">🎓</div>
+                            <div class="stats-details">
+                                <div class="stats-number">260+</div>
+                                <div class="stats-text">Online Resume<br>Created</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         FEATURES SECTION
+         =================================== -->
+    <section class="features" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What You Get</span>
+                <h2 class="section-title">
+                    You're Not Just Another Applicant And Your Resume Shouldn't Look Like One
+                </h2>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1: Resume -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="./ATS.png"/>
+
+                    </div>
+                    <h3 class="feature-title">A Resume That Passes ATS Filters</h3>
+                    <p class="feature-description">
+                        Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Cover Letter -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="./coverlet.png" alt="">
+
+                    </div>
+                    <h3 class="feature-title">A Cover Letter That Gets Read</h3>
+                    <p class="feature-description">
+                        Stand out with a cover letter that speaks directly to the job and reflects your strengths.
+                    </p>
+                </div>
+
+                <!-- Feature 3: LinkedIn Profile -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="./linkedin.png" alt="">
+                    </div>
+                    <h3 class="feature-title">A LinkedIn Profile That Works For You</h3>
+                    <p class="feature-description">
+                        Attract the right eyes, start conversations, and show up in recruiter searches.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Interview Confidence -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="./interview.png" alt="">
+                        </div>
+                    <h3 class="feature-title">Interview Confidence</h3>
+                    <p class="feature-description">
+                        Interview preparation with real HR professionals so you speak clearly, confidently, and convincingly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         JAVASCRIPT FOR MOBILE MENU
+         =================================== -->
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navMenu = document.getElementById('navMenu');
+            const mobileToggle = document.querySelector('.mobile-toggle');
+            
+            if (!navMenu.contains(event.target) && !mobileToggle.contains(event.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('active');
+            });
+        });
+
+        // Handle smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
